@@ -373,6 +373,9 @@ mount_target() {
 
   mount_once "$P_BOOT" "$TARGET/boot"
   mount_once "$P_EFI"  "$TARGET/boot/efi"
+
+  chmod 1777 "$TARGET/tmp" "$TARGET/var/tmp"
+  
   ok "célrendszer mountolva: $TARGET"
 }
 
