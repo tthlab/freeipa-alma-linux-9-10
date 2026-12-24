@@ -6,7 +6,7 @@
 # btrfs gyökérrel, snapshot-barát subvolume-elrendezéssel (Snapper + grub-btrfs).
 #
 # Futtatás élő Ubuntu USB-ről, UEFI módban, root jogosultsággal:
-#
+#   sudo ./ubuntu-btrfs-install.sh --disk /dev/sda --hostname gep --user anna --locale hu_HU.UTF-8 --yes --password-fd 3 3<<<'TitkosJelszo123!'
 #   sudo ./ubuntu-btrfs-install.sh --disk /dev/sda --hostname gep --user anna --check-only
 #   sudo ./ubuntu-btrfs-install.sh --disk /dev/sda --hostname gep --user anna
 #   sudo ./ubuntu-btrfs-install.sh --disk /dev/sda --hostname gep --user anna --resume
